@@ -1,14 +1,14 @@
 {
-  "sourceSha": "ec80196a9def25aafee84b06d68ebfcce3b02564",
-  "sourceRunId": "50340031959",
-  "builtAt": "2026-12-18T16:37:43Z",
-  "distSha256": "ea6fabc7b6ba56d046bdfd7c8478df7947dca62c8716ebbca868c63193526a1a",
-  "baseVersion": "22.4.0",
+  "sourceSha": "32d19caada30708229ae85ff758573c6ae3edd29",
+  "sourceRunId": "50592340609",
+  "builtAt": "2026-12-20T06:40:48Z",
+  "distSha256": "581bb10155acd972ba50e203867af6d1fa9be6ff0ca167d0cef3d2b5f6ea4c85",
+  "baseVersion": "26.3.0",
   "syncFiles": [
     "dist/index.js",
     "package.json",
     "release-manifest.json"
   ],
-  "releaseGraphHash": "04aaa66db6d836ec8641f5d8a31e1e7b82b7455aa4d88d2c447c262ae36a052a",
-  "version": "22.4.0"
+  "releaseGraphHash": "6562be7d32df4582a5cc8f3f2134bada2f298a9e3772faf17f893f607ee0afa0",
+  "version": "26.3.0"
 }
