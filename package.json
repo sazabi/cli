@@ -1,6 +1,6 @@
 {
   "name": "@sazabi/cli",
-  "version": "27.0.1",
+  "version": "29.2.0",
   "description": "The Sazabi CLI",
   "type": "module",
   "license": "Apache-2.0",
