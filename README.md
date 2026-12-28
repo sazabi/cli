@@ -14,6 +14,17 @@ Then run:
 sazabi
 ```
 
+### Start without an account
+
+Coding agents and headless setups can create an account with no email or browser:
+
+```sh
+sazabi auth sign-up --anonymous
+sazabi onboarding start
+```
+
+Later, hand the organization to a person with `sazabi members invite --email <email> --role owner`.
+
 ## About this repository
 
 This is the **public release repository** for the Sazabi CLI. It serves as:
