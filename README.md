@@ -14,9 +14,9 @@ Then run:
 sazabi
 ```
 
-### Start without an account
+### Try it now without signing up
 
-Coding agents and headless setups can create an account with no email or browser:
+No email or browser needed. Logs only, no AI. Add your email later to keep it. Sign-up creates a default organization and project, so the next step is connecting logs:
 
 ```sh
 sazabi auth sign-up --anonymous
