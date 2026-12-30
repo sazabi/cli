@@ -20,7 +20,7 @@ No email or browser needed. Logs only, no AI. Add your email later to keep it. S
 
 ```sh
 sazabi auth sign-up --anonymous
-sazabi onboarding start
+sazabi start
 ```
 
 Later, hand the organization to a person with `sazabi members invite --email <email> --role owner`.
