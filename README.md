@@ -14,6 +14,17 @@ Then run:
 sazabi
 ```
 
+### Try it now without signing up
+
+No email or browser needed. Logs only, no AI. Add your email later to keep it. Sign-up creates a default organization and project, so the next step is connecting logs:
+
+```sh
+sazabi auth sign-up --anonymous
+sazabi start
+```
+
+Later, hand the organization to a person with `sazabi members invite --email <email> --role owner`.
+
 ## About this repository
 
 This is the **public release repository** for the Sazabi CLI. It serves as:
