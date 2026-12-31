@@ -2,28 +2,25 @@
 
 The command-line interface for [Sazabi](https://sazabi.ai).
 
+## Getting started
+
+```sh
+npx @sazabi/cli@latest start
+```
+
+### Try it now without signing up
+
+To start without an account, run `sazabi start` and choose to try it without signing up. No email or browser needed. Logs only, no AI. Add your email later to keep it. Setup creates a default organization and project so you can connect logs.
+
+Later, hand the organization to a person with `sazabi members invite --email <email> --role owner`.
+
 ## Installation
 
 ```sh
 npm install -g @sazabi/cli
 ```
 
-Then run:
-
-```sh
-sazabi
-```
-
-### Try it now without signing up
-
-No email or browser needed. Logs only, no AI. Add your email later to keep it. Sign-up creates a default organization and project, so the next step is connecting logs:
-
-```sh
-sazabi auth sign-up --anonymous
-sazabi start
-```
-
-Later, hand the organization to a person with `sazabi members invite --email <email> --role owner`.
+`npm install -g @sazabi/cli` can fail when your npm prefix is owned by root. Use `npx @sazabi/cli@latest` instead, or install with `--prefix`.
 
 ## About this repository
 
