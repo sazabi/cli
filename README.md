@@ -20,7 +20,7 @@ Later, hand the organization to a person with `sazabi members invite --email <em
 npm install -g @sazabi/cli
 ```
 
-`npm install -g @sazabi/cli` can fail when your npm prefix is owned by root. Use `npx @sazabi/cli@latest` instead, or install with `--prefix`.
+`npm install -g @sazabi/cli` can fail when your npm prefix is owned by root. Use `npx @sazabi/cli@latest` instead, or install to your home folder: `npm install -g --prefix ~/.local @sazabi/cli`.
 
 ## About this repository
 
